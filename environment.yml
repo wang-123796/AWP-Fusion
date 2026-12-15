@@ -1,0 +1,23 @@
+name: clean-contact
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - scipy
+  - tensorboardx
+  - biotite
+  - biopython
+  - scikit-learn
+  - tqdm
+  - pyyaml
+  - numpy
+  - pandas
+  - matplotlib
+  - pip
+  - pip:
+    - torch
+    - torch-geometric
+    - fair-esm
+    - umap-learn
+    - plotly
+    - statsmodels
